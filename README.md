@@ -2,13 +2,13 @@
 
 ### 👨‍💻 About Me
 
-I am a passionate **[ AWS DevOps Engineer / Software Developer]** with a focus on building scalable infrastructure and automating workflows.
+I am a passionate ** AWS DevOps Engineer ** with a focus on building scalable infrastructure and automating workflows.
 
-- 🔭 I’m currently working on **[Athora project in TCS]**
-- 🌱 I’m currently learning **[AWS, GitHub, Jenkins, Maven, SonarQube, Docker, Argo CD, Kubernetes, Prometheus, Grafana, CloudWatch]**
+- 🔭 I’m currently working on **Athora project in TCS**
+- 🌱 I’m currently learning **AWS, GitHub, Jenkins, Maven, SonarQube, Docker, Argo CD, Kubernetes, Prometheus, Grafana, CloudWatch**
 - 👯 I’m looking to collaborate on **Open Source projects**
 - 💬 Ask me about **AWS, Docker, Kubernetes, and CI/CD**
-- 📫 How to reach me: **[katamvishnuvardhanreddy259@gmail.com]**
+- 📫 How to reach me: **katamvishnuvardhanreddy259@gmail.com**
 
 ---
 
@@ -31,17 +31,6 @@ I am a passionate **[ AWS DevOps Engineer / Software Developer]** with a focus o
 ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[KatamreddyVishnu]&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[KatamreddyVishnu]&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
----
 
 ### 🤝 Connect with Me
 
